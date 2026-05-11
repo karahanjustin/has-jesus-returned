@@ -109,7 +109,7 @@
       loading.hidden = false;
 
       const jokes = pickThree();
-      const totalDuration = 4200;
+      const totalDuration = 9200;
       const perJoke = totalDuration / jokes.length;
       let i = 0;
 
